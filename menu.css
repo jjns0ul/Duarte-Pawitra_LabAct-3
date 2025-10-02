@@ -1,0 +1,271 @@
+.menu_page {
+  text-shadow: 0px 0px 4px rgba(0, 0, 0, 0.6);
+  margin: 0;
+}
+
+.mn_fdrinks {
+  display: grid;
+  background: rgba(249, 206, 162, 0.7);
+  box-shadow: black 0 0 8px;
+  border-radius: 13px;
+  background-image: url(fade.png);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  max-width: 1668px;
+  margin: 50px;
+  margin-bottom: 100px;
+  padding: 20px;
+  max-height: 850px;
+}
+
+.mn_header1,
+.mn_header2 {
+  font-family: "Hammersmith One";
+  font-size: 100px;
+}
+
+.mn_header1 {
+  color: white;
+  margin-left: 60px;
+  letter-spacing: -2px;
+  margin-left: 60px;
+  letter-spacing: -2px;
+  line-height: 86px;
+  margin-top: 50px;
+}
+
+.mn_header2 {
+  color: #f9cea2;
+  margin-top: -204px;
+  margin-left: 274px;
+}
+
+.mn_subtitle {
+  margin-top: -10px;
+}
+
+#mn_button {
+  margin-left: 60px;
+  margin-top: 75px;
+  margin-bottom: 30px;
+  background-color: rgba(111, 78, 55, 0.5);
+  z-index: 5;
+}
+
+.logo2 {
+  margin-left: 5px;
+  margin-top: -200px;
+}
+
+.mn_text {
+  font-family: "Hammersmith One";
+  color: #f9cea2;
+  margin-left: 60px;
+  font-size: 36px;
+  margin-top: -220px;
+}
+
+.matcha {
+  position: absolute;
+  margin-top: 336px;
+  margin-left: 1050px;
+}
+
+.coffee1 {
+  margin-top: -1000px;
+  margin-left: 925px;
+}
+
+.coffee2 {
+  position: absolute;
+  margin-top: 255px;
+  margin-left: 740px;
+}
+
+.cofbeans {
+  position: absolute;
+  margin-left: 440px;
+  margin-top: 300px;
+}
+
+.menu-container {
+  width: 1708px;
+  margin: auto;
+  font-size: 24px;
+  font-family: "Hammersmith One", sans-serif;
+}
+
+.mn_list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.Coffee,
+.Non_Coffee,
+.PS,
+.ADBF {
+  flex: 1;
+  min-width: 400px;
+  background: rgba(249, 206, 162, 0.9);
+  color: #6f4e37;
+  border-radius: 8px;
+  box-shadow: 0 0 8px black;
+  padding: 20px;
+}
+
+.mn_title {
+  font-size: 36px;
+  margin-bottom: 20px;
+  margin-top: 5px;
+}
+
+.mn_table {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px 20px;
+  align-items: center;
+}
+
+.PS .mn_table,
+.ADBF .mn_table {
+  grid-template-columns: 1fr 1fr;
+}
+
+.mn_header {
+  font-weight: bold;
+  border-bottom: 2px solid #6f4e37;
+  padding-bottom: 5px;
+}
+
+.notes {
+  margin: 20px auto;
+  padding: 10px;
+  /* padding-left: 12px;
+  padding-right: 12px; */
+  background: rgba(249, 206, 162, 0.9);
+  color: #6f4e37;
+  border-radius: 10px;
+  box-shadow: 0 0 8px black;
+  text-align: center;
+  font-size: 20px;
+  max-width: 1300px;
+  margin-bottom: 10vh;
+}
+
+@media (max-width: 1024px) {
+  .menu-container {
+    width: 95%;
+    font-size: 20px;
+  }
+  .mn_title {
+    font-size: 28px;
+  }
+}
+
+.n_title {
+  margin-left: 5px;
+  margin-top: -26px;
+}
+
+.n_text {
+  margin-top: -22px;
+  line-height: 30px;
+  letter-spacing: 1px;
+  word-spacing: 1.5px;
+}
+
+.mn_ffoods {
+  position: relative;
+  max-width: 1709px;
+  width: 100%;
+  margin: 50px auto;
+  height: auto;
+  background: rgba(249, 206, 162, 0.7);
+  border-radius: 13px;
+  box-shadow: black 0 0 8px;
+  overflow: hidden;
+  padding: 0;
+}
+
+.food-highlights {
+  width: 102%;
+  object-fit: cover;
+}
+
+#mn_button {
+  color: white;
+  background-color: rgba(183, 144, 118, 0.4);
+  width: 260px;
+  height: 70px;
+  border: none;
+  align-items: center;
+  box-shadow: black 0 0 8px;
+  border-radius: 32px;
+  font-size: 40px;
+  font-family: "Hammersmith One";
+  text-shadow: 0px 0px 4px rgba(0, 0, 0, 0.9);
+  /* transition: all 0.5s ease; */
+}
+
+.mn_subtitle {
+  font-family: "sans-serif";
+  margin-left: 60px;
+  font-size: 32px;
+  color: white;
+  line-height: 35px;
+  letter-spacing: 1px;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+#ft-menu {
+  margin-top: 15vh;
+}
+
+.button:hover {
+  opacity: 0.8;
+  box-shadow: black 0 0 8px;
+  color: white;
+  transform: translateY(-20px);
+  transition: 1s;
+  z-index: 5;
+}
+
+.button:hover::after {
+  content: "";
+  position: absolute;
+  opacity: 1;
+  width: 80px;
+  top: 2px;
+  left: 90px;
+  right: 2px;
+  bottom: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 234, 212, 0.5),
+    transparent
+  );
+  animation: loading 2s infinite ease;
+  transition: 1s;
+}
+
+@keyframes loading {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.button:active {
+  transform: translateY(-1px);
+}

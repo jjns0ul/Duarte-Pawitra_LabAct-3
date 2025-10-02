@@ -1,0 +1,279 @@
+.event-container {
+  position: relative;
+  max-width: 1668px;
+  margin: 50px auto;
+  padding: 20px;
+  min-height: 600px;
+}
+
+.event-rectangle {
+  position: absolute;
+  inset: 0;
+  background: rgba(135, 92, 63, 0.7);
+  border-radius: 13px;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25), 0px -4px 4px rgba(0, 0, 0, 0.25),
+    4px 0px 4px rgba(0, 0, 0, 0.25), -4px 0px 4px rgba(0, 0, 0, 0.25);
+  z-index: -1;
+}
+
+.event-texts {
+  padding: 70px;
+  color: #fff;
+  position: relative;
+  height: auto;
+}
+
+.event-heading {
+  font-family: "Hammersmith One", sans-serif;
+  font-size: clamp(32px, 6vw, 96px);
+  font-weight: 400;
+  line-height: 0.15;
+  letter-spacing: -0.04em;
+  margin-top: 5px;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  z-index: 3;
+}
+#brown-font {
+  color: #f9cea2;
+}
+
+#book-club {
+  text-align: right;
+}
+.event-subtitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-family: "Hammersmith One", sans-serif;
+  font-size: clamp(20px, 4vw, 52px);
+  text-decoration: underline;
+  font-weight: 400;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  margin-bottom: 20px;
+  padding-top: 75px;
+}
+.event-subtitle .icon {
+  width: 40px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.event-description {
+  font-family: "Ibarra Real Nova", serif;
+  font-size: clamp(16px, 2.5vw, 32px);
+  font-weight: 400;
+  line-height: 1.4;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25), 0px -4px 4px rgba(0, 0, 0, 0.25),
+    4px 0px 4px rgba(0, 0, 0, 0.25), -4px 0px 4px rgba(0, 0, 0, 0.25);
+  max-width: 500px;
+  margin-top: 10px;
+  padding-bottom: 13px;
+}
+
+#desc4 {
+  font-size: 30px;
+  text-align: right;
+  line-height: 1;
+}
+#desc3 {
+  font-size: 30px;
+  /* margin-bottom: 7vh; */
+  line-height: 1;
+}
+
+#desc1 {
+  font-size: 30px;
+  text-align: right;
+  line-height: 1;
+}
+#latte-desc {
+  font-size: 30px;
+  text-align: left;
+  line-height: 1;
+  margin-left: 8px;
+}
+.event-poster {
+  position: absolute;
+  top: 90px;
+  right: 80px;
+  max-width: 55%;
+}
+.event-poster img {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 1024px) {
+  .event-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: auto;
+  }
+
+  .event-texts {
+    max-width: 90%;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .event-poster {
+    position: static;
+    max-width: 75%;
+    margin: 20px auto 0;
+  }
+
+  .event-description {
+    margin-left: 50px;
+  }
+}
+
+@media (max-width: 600px) {
+  .event-heading {
+    font-size: 40px;
+    line-height: 1.2;
+  }
+
+  .event-subtitle {
+    font-size: 22px;
+    padding-top: 20px;
+  }
+
+  .event-description {
+    font-size: 18px;
+    max-width: 100%;
+  }
+
+  .event-poster {
+    max-width: 100%;
+    margin: 15px auto 0;
+  }
+}
+
+.events-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 15px;
+  padding: 50px;
+}
+
+.event-card {
+  position: relative;
+  border-radius: 13px;
+  overflow: hidden;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  min-height: 450px;
+}
+
+.event-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+.event-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 1;
+}
+
+.event-card:hover::after {
+  opacity: 1;
+}
+
+.event-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 35px;
+  text-decoration: underline;
+  margin: 0 0 0px;
+  font-weight: 400;
+  text-shadow: 2px 2px 3px rgba(0, 0, 0, 1);
+  z-index: 10;
+}
+
+.event-title .icon {
+  width: 35px;
+  margin-bottom: 35px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+#icon-mic {
+  width: 35px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+#book-club.event-title {
+  margin: 0;
+}
+#icon-book {
+  margin-bottom: 10px;
+  width: 35px;
+
+  height: auto;
+  flex-shrink: 0;
+}
+
+.event-desc {
+  font-family: "Ibarra Real Nova", serif;
+  line-height: 1.4;
+  color: #f9cea2;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.7);
+  z-index: 10;
+  font-size: 20px;
+}
+
+.event-card.tall {
+  grid-row: span 2;
+  min-height: 600px;
+}
+
+.event-card.wide {
+  grid-column: span 2;
+  min-height: 450px;
+}
+
+@media (max-width: 900px) {
+  .event-card.wide {
+    grid-column: span 1;
+  }
+  .event-title {
+    font-size: 28px;
+  }
+  .event-desc {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .events-section {
+    padding: 30px;
+    grid-template-columns: 1fr;
+  }
+  .event-card {
+    min-height: auto;
+    padding: 15px;
+  }
+  .event-title {
+    font-size: 22px;
+  }
+  .event-desc {
+    font-size: 14px;
+  }
+}
